@@ -491,3 +491,11 @@ boardAF focuses on the simulated embedded controller.
 Detailed physical-world simulation, vehicle dynamics, robotics physics, circuit simulation, sensor physics, and similar environment-specific behavior are outside the core scope of the project.
 
 Those systems can instead interact with boardAF through its external interfaces, allowing the simulated controller to treat its environment as the real world while boardAF remains focused on the microcontroller itself.
+
+## License
+
+boardAF is released under the MIT License.
+
+Copyright (c) 2026 Michael Warner.
+
+See the [LICENSE](LICENSE) file for details.
